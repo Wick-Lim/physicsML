@@ -1,0 +1,3 @@
+[workspace]
+members = ["physics-infer"]
+resolver = "2"
